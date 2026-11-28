@@ -36,6 +36,7 @@
         "//system/software_defined_vehicle/core_services/vsidl/middleware/rpc/transport/grpc",
         "//system/software_defined_vehicle/middleware:__subpackages__",
         "//system/software_defined_vehicle/platform/init_open_dice",
+        "//system/updater:__subpackages__",
         "//tools/netsim",
         "//tools/security/remote_provisioning/hwtrust",
         "//trusty/user/desktop/app/finger_guard",
